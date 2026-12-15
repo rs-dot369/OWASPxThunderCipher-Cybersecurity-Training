@@ -75,12 +75,12 @@ Remove every layer of encoding wrapping `layers.txt` to uncover the flag.
 	<img src="assets/flag2-3.png" alt="Base64 decoding in CyberChef" width="700" />
 	</p>    
 4. **Layer 3 (Base64):** Decoding the final Base64 string using **CyberChef** (**From Base64**) or **dcode.fr** reveals **Flag #2**.
- <p align="center">
-<img src="assets/flag2-4.png" alt="Base64 decoding in CyberChef" width="700" />
-</p>    
-<p align="center">
-<img src="assets/flag2-5.png" alt="Base64 decoding in CyberChef" width="700" />
-</p>    
+	 <p align="center">
+	<img src="assets/flag2-4.png" alt="Base64 decoding in CyberChef" width="700" />
+	</p>    
+	<p align="center">
+	<img src="assets/flag2-5.png" alt="Base64 decoding in CyberChef" width="700" />
+	</p>    
 ## Flag #3 — `message.txt`
 
 ### Objective
