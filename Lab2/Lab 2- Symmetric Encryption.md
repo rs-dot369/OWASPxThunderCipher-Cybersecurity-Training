@@ -24,7 +24,7 @@ Recommended tools: CyberChef, Python 3 with cryptography or pycryptodome
 - Initial XOR brute-force attempts on the raw hex string fail because the input must be converted from hexadecimal bytes first.
 - Apply **From Hex** in CyberChef first, then run **XOR Brute Force** to recover the key and **Flag #1**.
 
-<p align="center"> <img src="assets/flag1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 
 ### Flag #2 — `ciphertexts.txt` (AES-ECB Pattern Detection)
 
@@ -35,11 +35,11 @@ Recommended tools: CyberChef, Python 3 with cryptography or pycryptodome
 ### Flag #3 — `ciphertext.hex` (Key Recovery with Known Prefix)
 
 1. Decode the hex bytes in `ciphertext.hex` using **From Hex** in CyberChef.
-<p align="center"> <img src="assets/flag3-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag3-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 2. Apply **XOR** using the known flag format (`ThunderCipher{...}`) and iterative testing until a repeating key pattern emerges in the output.
-<p align="center"> <img src="assets/flag3-2.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag3-2.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 3. Use the recovered key to decrypt the full ciphertext and extract **Flag #3**.
-<p align="center"> <img src="assets/flag3-3.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag3-3.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 ### Flag #4 — `vault.bin` (Brute-Forcing a 4-Digit PIN in AES-CBC)
 
 1. Inspect `encrypt.py` to see how the key is derived.
@@ -89,14 +89,14 @@ for pin_num in range(10000):
 ```
 
 4. And we have flag4.
-<p align="center"> <img src="assets/flag4.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag4.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 
 ### Flag #5 — `secret.enc` (Using `announcement.txt` and `announcement.enc`)
 
 - Review the provided challenge files: `announcement.txt`, `announcement.enc`, and `secret.enc`.
-<p align="center"> <img src="assets/flag5-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag5-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 - Correlate the known plaintext/ciphertext pair (`announcement.txt` / `announcement.enc`) to recover the keystream or cipher parameters, then decrypt `secret.enc` to capture **Flag #5**.
-<p align="center"> <img src="assets/flag5-2.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag5-2.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
 ## Summary Table
 
 |**Flag**|**Target File**|**Vulnerability / Technique**|**Primary Tools**|
