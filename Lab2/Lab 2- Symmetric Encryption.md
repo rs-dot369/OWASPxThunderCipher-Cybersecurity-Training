@@ -31,7 +31,8 @@ Recommended tools: CyberChef, Python 3 with cryptography or pycryptodome
 - Review the prompt: find which line (out of 61) in `ciphertexts.txt` was encrypted using **AES in ECB mode**, formatted as `ThunderCipher{3cb_l34ks_p4tt3rns_l1n3_N}`.
 - In **ECB mode**, each 16-byte plaintext block is encrypted independently with the same key, so repeated plaintext blocks yield repeated ciphertext blocks.
 - Detect the repeated block structure across `ciphertexts.txt` (using a quick script or use gemini for analysis) to locate the repeating pattern on **line 23** (`N = 23`).
-<p align="center"> <img src="assets/flag2-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+	<p align="center"> <img src="assets/flag2-1.png" alt="Base64 decoding in CyberChef" width="700" /> </p>
+
 ### Flag #3 — `ciphertext.hex` (Key Recovery with Known Prefix)
 
 1. Decode the hex bytes in `ciphertext.hex` using **From Hex** in CyberChef.
